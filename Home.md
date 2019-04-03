@@ -1,0 +1,3 @@
+# Team Finder Wiki!
+
+- Requisitos
