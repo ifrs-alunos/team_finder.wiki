@@ -1,0 +1,1 @@
+Team Finder &copy; Diego Cardoso Nunes, Luís Eduardo Borges, 2019
