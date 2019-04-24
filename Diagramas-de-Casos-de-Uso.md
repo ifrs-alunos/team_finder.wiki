@@ -11,6 +11,6 @@ Todas as ações do módulo, com exceção de `Criar perfil` e `Logar`, dependem
 
 
 ## Diagrama de casos de uso do módulo de turmas
-Todas as ações do módulo dependem da ação `Logar`, do módulo de contas
+Todas as ações do módulo dependem da ação `Logar` do módulo de contas
 
 ![Casos de uso Team Finder - Módulo de turmas](https://i.ibb.co/4pf059c/Team-Finder-Casos-de-Uso-2-3-Turmas-L-der-1.png)
