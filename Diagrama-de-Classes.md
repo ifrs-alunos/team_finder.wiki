@@ -1,1 +1,1 @@
-![Diagrama de Classes](https://i.ibb.co/XCTgqLC/diagrama-de-classes.png)
+![Diagrama de Classes](https://i.ibb.co/6Xns35Y/diagrama-de-classes.png)
